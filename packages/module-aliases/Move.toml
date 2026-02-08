@@ -1,0 +1,6 @@
+[package]
+name = "AftermathModuleAliases"
+edition = "2024.beta"
+
+[addresses]
+module_aliases = "0x0"
