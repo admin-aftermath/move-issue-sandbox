@@ -1,0 +1,6 @@
+[package]
+name = "AftermathIssueExpectedError"
+edition = "2024.beta"
+
+[addresses]
+expected_error = "0x0"
